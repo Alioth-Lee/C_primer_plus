@@ -1,0 +1,3 @@
+﻿  chapter_2_exercises.c
+C:\Users\Alioth\source\repos\C_primer_plus\chapter_2_exercises.c(237,2): warning C4013: “two”未定义；假设外部返回 int
+C:\Users\Alioth\source\repos\C_primer_plus\chapter_2_exercises.c(241,6): error C2371: “two”: 重定义；不同的基类型
